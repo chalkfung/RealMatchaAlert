@@ -1,5 +1,5 @@
 {
-  "error_sig": "Sazen Tea (Kyoto): https://www.sazentea.com/en/products/p151-matcha-tenju.html|Sazen Tea (Kyoto): https://www.sazentea.com/en/products/p2425-matcha-awaraku.html|Sazen Tea (Kyoto): https://www.sazentea.com/en/products/p2427-matcha-kasuga-no-mukashi.html|Sazen Tea (Kyoto): https://www.sazentea.com/en/products/p2428-matcha-chajyu-no-mukashi.html|Sazen Tea (Kyoto): https://www.sazentea.com/en/products/p350-tsubokiri-matcha.html|Sazen Tea (Kyoto): https://www.sazentea.com/en/products/p446-matcha-awaraku.html",
+  "error_sig": "",
   "fx": {
     "rates": {
       "AED": 43.4348,
@@ -289,20 +289,7 @@
       "variant": "100g Bag",
       "watched": false
     },
-    "https://japanesetea.sg/prd/kinrin-matcha-40g-by-marukyu-koyamaen/#363-214": {
-      "available": true,
-      "brand": "Marukyu Koyamaen",
-      "currency": "USD",
-      "item": "Kinrin",
-      "name": "Kinrin Ceremonial Grade Uji Matcha Powder | Marukyu Koyamaen - Kyoto Japan | Shipping from Singapore",
-      "official": false,
-      "price": 42.48,
-      "site": "TeaLife (SG)",
-      "url": "https://japanesetea.sg/prd/kinrin-matcha-40g-by-marukyu-koyamaen/",
-      "variant": "20g Can",
-      "watched": false
-    },
-    "https://japanesetea.sg/prd/kinrin-matcha-40g-by-marukyu-koyamaen/#363-215": {
+    "https://japanesetea.sg/prd/kinrin-matcha-40g-by-marukyu-koyamaen/": {
       "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
@@ -312,7 +299,7 @@
       "price": 75.04,
       "site": "TeaLife (SG)",
       "url": "https://japanesetea.sg/prd/kinrin-matcha-40g-by-marukyu-koyamaen/",
-      "variant": "40g Can",
+      "variant": "",
       "watched": false
     },
     "https://japanesetea.sg/prd/ogurayama-30g-by-yamamasa-koyamaen/": {
@@ -352,19 +339,6 @@
       "site": "TeaLife (SG)",
       "url": "https://japanesetea.sg/prd/unkaku-matcha-by-marukyu-koyamaen/",
       "variant": "40g Can",
-      "watched": false
-    },
-    "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/": {
-      "available": true,
-      "brand": "Marukyu Koyamaen",
-      "currency": "USD",
-      "item": "Wakatake",
-      "name": "Wakatake Matcha Powder by Marukyu Koyamaen",
-      "official": false,
-      "price": 42.48,
-      "site": "TeaLife (SG)",
-      "url": "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/",
-      "variant": "",
       "watched": false
     },
     "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/#365-218": {
@@ -2575,5 +2549,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-11-29T10:08:18+00:00"
+  "updated_at": "2026-11-29T11:08:23+00:00"
 }
