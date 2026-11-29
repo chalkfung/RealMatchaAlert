@@ -354,6 +354,19 @@
       "variant": "40g Can",
       "watched": false
     },
+    "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/": {
+      "available": true,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Wakatake",
+      "name": "Wakatake Matcha Powder by Marukyu Koyamaen",
+      "official": false,
+      "price": 42.48,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/",
+      "variant": "",
+      "watched": false
+    },
     "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/#365-218": {
       "available": true,
       "brand": "Marukyu Koyamaen",
@@ -2562,5 +2575,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-11-29T08:08:18+00:00"
+  "updated_at": "2026-11-29T10:08:18+00:00"
 }
