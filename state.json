@@ -277,7 +277,7 @@
       "watched": false
     },
     "https://japanesetea.sg/prd/isuzu-matcha-100g-by-marukyu-koyamaen/#360-208": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Isuzu",
@@ -352,45 +352,6 @@
       "site": "TeaLife (SG)",
       "url": "https://japanesetea.sg/prd/unkaku-matcha-by-marukyu-koyamaen/",
       "variant": "40g Can",
-      "watched": false
-    },
-    "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/#365-218": {
-      "available": true,
-      "brand": "Marukyu Koyamaen",
-      "currency": "USD",
-      "item": "Wakatake",
-      "name": "Wakatake Matcha Powder by Marukyu Koyamaen",
-      "official": false,
-      "price": 42.46,
-      "site": "TeaLife (SG)",
-      "url": "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/",
-      "variant": "100g Bag",
-      "watched": false
-    },
-    "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/#365-219": {
-      "available": false,
-      "brand": "Marukyu Koyamaen",
-      "currency": "USD",
-      "item": "Wakatake",
-      "name": "Wakatake Matcha Powder by Marukyu Koyamaen",
-      "official": false,
-      "price": 164.88,
-      "site": "TeaLife (SG)",
-      "url": "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/",
-      "variant": "500g Bag",
-      "watched": false
-    },
-    "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/#365-220": {
-      "available": false,
-      "brand": "Marukyu Koyamaen",
-      "currency": "USD",
-      "item": "Wakatake",
-      "name": "Wakatake Matcha Powder by Marukyu Koyamaen",
-      "official": false,
-      "price": 308.99,
-      "site": "TeaLife (SG)",
-      "url": "https://japanesetea.sg/prd/wakatake-matcha-100g-by-marukyu-koyamaen/",
-      "variant": "1000g Bag",
       "watched": false
     },
     "https://japanesetea.sg/prd/wakou-matcha-40g-by-marukyu-koyamaen/#362-211": {
@@ -2562,5 +2523,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-01T08:08:26+00:00"
+  "updated_at": "2026-12-01T15:08:28+00:00"
 }
