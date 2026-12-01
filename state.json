@@ -289,7 +289,20 @@
       "variant": "100g Bag",
       "watched": false
     },
-    "https://japanesetea.sg/prd/kinrin-matcha-40g-by-marukyu-koyamaen/": {
+    "https://japanesetea.sg/prd/kinrin-matcha-40g-by-marukyu-koyamaen/#363-214": {
+      "available": true,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Kinrin",
+      "name": "Kinrin Ceremonial Grade Uji Matcha Powder | Marukyu Koyamaen - Kyoto Japan | Shipping from Singapore",
+      "official": false,
+      "price": 42.46,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/kinrin-matcha-40g-by-marukyu-koyamaen/",
+      "variant": "20g Can",
+      "watched": false
+    },
+    "https://japanesetea.sg/prd/kinrin-matcha-40g-by-marukyu-koyamaen/#363-215": {
       "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
@@ -299,7 +312,7 @@
       "price": 75.0,
       "site": "TeaLife (SG)",
       "url": "https://japanesetea.sg/prd/kinrin-matcha-40g-by-marukyu-koyamaen/",
-      "variant": "",
+      "variant": "40g Can",
       "watched": false
     },
     "https://japanesetea.sg/prd/ogurayama-30g-by-yamamasa-koyamaen/": {
@@ -673,7 +686,7 @@
       "item": "Shinobu no Mukashi",
       "name": "Shinobu no Mukashi 40g matcha powder",
       "official": false,
-      "price": 55.0,
+      "price": 54.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/shinobu-no-mukashi-40g-matcha",
       "variant": "",
@@ -2549,5 +2562,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-01T02:08:29+00:00"
+  "updated_at": "2026-12-01T03:08:28+00:00"
 }
