@@ -478,7 +478,7 @@
       "item": "Gabaron",
       "name": "Gabaron 100g matcha powder",
       "official": false,
-      "price": 79.0,
+      "price": 80.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/gabaron-100gr-matcha-teapor",
       "variant": "",
@@ -706,7 +706,7 @@
       "watched": false
     },
     "https://matchamiyako.com/products/wakatake-matcha-teapor-suteshez-100gr#39982298988637": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Wakatake",
@@ -2523,5 +2523,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-01T15:08:28+00:00"
+  "updated_at": "2026-12-02T05:08:26+00:00"
 }
