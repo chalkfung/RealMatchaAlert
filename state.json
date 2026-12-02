@@ -511,7 +511,7 @@
       "watched": false
     },
     "https://matchamiyako.com/products/isuzu-100-gr-matcha#43278962589789": {
-      "available": false,
+      "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Isuzu",
@@ -524,13 +524,13 @@
       "watched": true
     },
     "https://matchamiyako.com/products/isuzu-40-gr-matcha#43278939521117": {
-      "available": false,
+      "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Isuzu",
       "name": "Isuzu 40g matcha powder",
       "official": false,
-      "price": 21.0,
+      "price": 22.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/isuzu-40-gr-matcha",
       "variant": "",
@@ -556,7 +556,7 @@
       "item": "Kinrin",
       "name": "Kinrin 40g matcha powder",
       "official": false,
-      "price": 49.0,
+      "price": 50.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/kinrin-40g-matcha",
       "variant": "",
@@ -712,7 +712,7 @@
       "item": "Wakatake",
       "name": "Wakatake 100g matcha powder for cooking",
       "official": false,
-      "price": 28.0,
+      "price": 29.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/wakatake-matcha-teapor-suteshez-100gr",
       "variant": "",
@@ -2523,5 +2523,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-02T12:08:23+00:00"
+  "updated_at": "2026-12-02T15:08:29+00:00"
 }
