@@ -354,21 +354,8 @@
       "variant": "40g Can",
       "watched": false
     },
-    "https://japanesetea.sg/prd/wakou-matcha-40g-by-marukyu-koyamaen/#362-211": {
+    "https://japanesetea.sg/prd/wakou-matcha-40g-by-marukyu-koyamaen/": {
       "available": true,
-      "brand": "Marukyu Koyamaen",
-      "currency": "USD",
-      "item": "Wako",
-      "name": "Wako Ceremonial Grade Uji Matcha Powder | Marukyu Koyamaen - Kyoto Japan | Shipping from Singapore",
-      "official": false,
-      "price": 33.66,
-      "site": "TeaLife (SG)",
-      "url": "https://japanesetea.sg/prd/wakou-matcha-40g-by-marukyu-koyamaen/",
-      "variant": "20g Can",
-      "watched": false
-    },
-    "https://japanesetea.sg/prd/wakou-matcha-40g-by-marukyu-koyamaen/#362-212": {
-      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Wako",
@@ -377,20 +364,7 @@
       "price": 57.11,
       "site": "TeaLife (SG)",
       "url": "https://japanesetea.sg/prd/wakou-matcha-40g-by-marukyu-koyamaen/",
-      "variant": "40g Can",
-      "watched": false
-    },
-    "https://japanesetea.sg/prd/wakou-matcha-40g-by-marukyu-koyamaen/#362-213": {
-      "available": false,
-      "brand": "Marukyu Koyamaen",
-      "currency": "USD",
-      "item": "Wako",
-      "name": "Wako Ceremonial Grade Uji Matcha Powder | Marukyu Koyamaen - Kyoto Japan | Shipping from Singapore",
-      "official": false,
-      "price": 83.57,
-      "site": "TeaLife (SG)",
-      "url": "https://japanesetea.sg/prd/wakou-matcha-40g-by-marukyu-koyamaen/",
-      "variant": "100g Bag",
+      "variant": "",
       "watched": false
     },
     "https://japanesetea.sg/prd/yugen-matcha-by-marukyu-koyamaen/#359-204": {
@@ -2523,5 +2497,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-02T20:08:34+00:00"
+  "updated_at": "2026-12-02T21:08:22+00:00"
 }
