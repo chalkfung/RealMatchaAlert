@@ -186,7 +186,7 @@
       "watched": false
     },
     "https://japanesetea.sg/prd/aoarashi-matcha-by-marukyu-koyamaen/#357-200": {
-      "available": false,
+      "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Aoarashi",
@@ -237,6 +237,58 @@
       "variant": "100g Bag",
       "watched": false
     },
+    "https://japanesetea.sg/prd/choan-matcha-by-marukyu-koyamaen/#366-221": {
+      "available": true,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Choan",
+      "name": "Choan Matcha Powder by Marukyu Koyamaen",
+      "official": false,
+      "price": 99.54,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/choan-matcha-by-marukyu-koyamaen/",
+      "variant": "20g Can",
+      "watched": false
+    },
+    "https://japanesetea.sg/prd/choan-matcha-by-marukyu-koyamaen/#366-222": {
+      "available": false,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Choan",
+      "name": "Choan Matcha Powder by Marukyu Koyamaen",
+      "official": false,
+      "price": 193.51,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/choan-matcha-by-marukyu-koyamaen/",
+      "variant": "40g Can",
+      "watched": false
+    },
+    "https://japanesetea.sg/prd/eiju-matcha-by-marukyu-koyamaen/#370-229": {
+      "available": true,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Eiju",
+      "name": "Eiju Matcha Powder by Marukyu Koyamaen",
+      "official": false,
+      "price": 55.49,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/eiju-matcha-by-marukyu-koyamaen/",
+      "variant": "20g Can",
+      "watched": false
+    },
+    "https://japanesetea.sg/prd/eiju-matcha-by-marukyu-koyamaen/#370-297": {
+      "available": false,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Eiju",
+      "name": "Eiju Matcha Powder by Marukyu Koyamaen",
+      "official": false,
+      "price": 104.95,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/eiju-matcha-by-marukyu-koyamaen/",
+      "variant": "40g Can",
+      "watched": false
+    },
     "https://japanesetea.sg/prd/hatsu-no-mori-matcha-by-marukyu-koyamaen/#368-225": {
       "available": true,
       "brand": "Marukyu Koyamaen",
@@ -277,7 +329,7 @@
       "watched": false
     },
     "https://japanesetea.sg/prd/isuzu-matcha-100g-by-marukyu-koyamaen/#360-208": {
-      "available": false,
+      "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Isuzu",
@@ -315,6 +367,32 @@
       "variant": "40g Can",
       "watched": false
     },
+    "https://japanesetea.sg/prd/kiwami-choan-matcha-20g-by-marukyu-koyamaen/#367-223": {
+      "available": true,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Kiwami Choan",
+      "name": "Kiwami Choan Matcha Powder by Marukyu Koyamaen",
+      "official": false,
+      "price": 176.51,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/kiwami-choan-matcha-20g-by-marukyu-koyamaen/",
+      "variant": "20g Can",
+      "watched": false
+    },
+    "https://japanesetea.sg/prd/kiwami-choan-matcha-20g-by-marukyu-koyamaen/#367-224": {
+      "available": false,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Kiwami Choan",
+      "name": "Kiwami Choan Matcha Powder by Marukyu Koyamaen",
+      "official": false,
+      "price": 347.5,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/kiwami-choan-matcha-20g-by-marukyu-koyamaen/",
+      "variant": "40g Can",
+      "watched": false
+    },
     "https://japanesetea.sg/prd/ogurayama-30g-by-yamamasa-koyamaen/": {
       "available": true,
       "brand": "Yamamasa Koyamaen",
@@ -326,6 +404,32 @@
       "site": "TeaLife (SG)",
       "url": "https://japanesetea.sg/prd/ogurayama-30g-by-yamamasa-koyamaen/",
       "variant": "",
+      "watched": false
+    },
+    "https://japanesetea.sg/prd/tenjyu-award-winning-matcha-by-marukyu-koyamaen/#358-202": {
+      "available": true,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Tenju",
+      "name": "Tenju Ceremonial Grade Uji Matcha Powder | Marukyu Koyamaen - Kyoto Japan | Shipping from Singapore",
+      "official": false,
+      "price": 282.46,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/tenjyu-award-winning-matcha-by-marukyu-koyamaen/",
+      "variant": "20g Can",
+      "watched": false
+    },
+    "https://japanesetea.sg/prd/tenjyu-award-winning-matcha-by-marukyu-koyamaen/#358-203": {
+      "available": false,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Tenju",
+      "name": "Tenju Ceremonial Grade Uji Matcha Powder | Marukyu Koyamaen - Kyoto Japan | Shipping from Singapore",
+      "official": false,
+      "price": 564.99,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/tenjyu-award-winning-matcha-by-marukyu-koyamaen/",
+      "variant": "40g Can",
       "watched": false
     },
     "https://japanesetea.sg/prd/unkaku-matcha-by-marukyu-koyamaen/#364-216": {
@@ -368,7 +472,7 @@
       "watched": false
     },
     "https://japanesetea.sg/prd/wakou-matcha-40g-by-marukyu-koyamaen/#362-212": {
-      "available": false,
+      "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Wako",
@@ -634,7 +738,7 @@
       "item": "Hatsu Enishi",
       "name": "Hatsu Enishi 40g Seasonal Premium Matcha (Limited Product)",
       "official": false,
-      "price": 65.0,
+      "price": 64.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/shincha-hatsu-enishi-40-gr-matcha-teapor",
       "variant": "",
@@ -2523,5 +2627,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-03T05:08:27+00:00"
+  "updated_at": "2026-12-03T07:08:36+00:00"
 }
