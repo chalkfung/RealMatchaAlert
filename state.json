@@ -582,7 +582,7 @@
       "item": "Gabaron",
       "name": "Gabaron 100g matcha powder",
       "official": false,
-      "price": 79.0,
+      "price": 80.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/gabaron-100gr-matcha-teapor",
       "variant": "",
@@ -738,7 +738,7 @@
       "item": "Hatsu Enishi",
       "name": "Hatsu Enishi 40g Seasonal Premium Matcha (Limited Product)",
       "official": false,
-      "price": 64.0,
+      "price": 65.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/shincha-hatsu-enishi-40-gr-matcha-teapor",
       "variant": "",
@@ -797,7 +797,7 @@
       "watched": false
     },
     "https://matchamiyako.com/products/wakatake-200g-matcha-powder#40451984523357": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Wakatake",
@@ -842,7 +842,7 @@
       "item": "Wako",
       "name": "Wako 100g matcha powder",
       "official": false,
-      "price": 92.0,
+      "price": 93.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/wako-100g",
       "variant": "",
@@ -2627,5 +2627,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-04T13:08:45+00:00"
+  "updated_at": "2026-12-04T14:08:38+00:00"
 }
