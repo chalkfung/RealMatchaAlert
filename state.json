@@ -497,20 +497,7 @@
       "variant": "100g Bag",
       "watched": false
     },
-    "https://japanesetea.sg/prd/yugen-matcha-by-marukyu-koyamaen/#359-204": {
-      "available": true,
-      "brand": "Marukyu Koyamaen",
-      "currency": "USD",
-      "item": "Yugen",
-      "name": "Yugen Ceremonial Grade Uji Matcha Powder | Marukyu Koyamaen - Kyoto Japan | Shipping from Singapore",
-      "official": false,
-      "price": 28.44,
-      "site": "TeaLife (SG)",
-      "url": "https://japanesetea.sg/prd/yugen-matcha-by-marukyu-koyamaen/",
-      "variant": "20g Can",
-      "watched": false
-    },
-    "https://japanesetea.sg/prd/yugen-matcha-by-marukyu-koyamaen/#359-205": {
+    "https://japanesetea.sg/prd/yugen-matcha-by-marukyu-koyamaen/": {
       "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
@@ -520,20 +507,7 @@
       "price": 49.3,
       "site": "TeaLife (SG)",
       "url": "https://japanesetea.sg/prd/yugen-matcha-by-marukyu-koyamaen/",
-      "variant": "40g Can",
-      "watched": false
-    },
-    "https://japanesetea.sg/prd/yugen-matcha-by-marukyu-koyamaen/#359-206": {
-      "available": false,
-      "brand": "Marukyu Koyamaen",
-      "currency": "USD",
-      "item": "Yugen",
-      "name": "Yugen Ceremonial Grade Uji Matcha Powder | Marukyu Koyamaen - Kyoto Japan | Shipping from Singapore",
-      "official": false,
-      "price": 99.52,
-      "site": "TeaLife (SG)",
-      "url": "https://japanesetea.sg/prd/yugen-matcha-by-marukyu-koyamaen/",
-      "variant": "100g Bag",
+      "variant": "",
       "watched": false
     },
     "https://matchamiyako.com/products/alacsony-koffeintartalmu-matcha-teapor-40g#42893365117021": {
@@ -582,7 +556,7 @@
       "item": "Gabaron",
       "name": "Gabaron 100g matcha powder",
       "official": false,
-      "price": 80.0,
+      "price": 79.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/gabaron-100gr-matcha-teapor",
       "variant": "",
@@ -2627,5 +2601,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-04T15:08:38+00:00"
+  "updated_at": "2026-12-04T18:08:33+00:00"
 }
