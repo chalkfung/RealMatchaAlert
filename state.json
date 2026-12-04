@@ -797,7 +797,7 @@
       "watched": false
     },
     "https://matchamiyako.com/products/wakatake-200g-matcha-powder#40451984523357": {
-      "available": false,
+      "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Wakatake",
@@ -2627,5 +2627,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-04T14:08:38+00:00"
+  "updated_at": "2026-12-04T15:08:38+00:00"
 }
