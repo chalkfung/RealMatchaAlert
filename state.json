@@ -576,7 +576,7 @@
       "watched": false
     },
     "https://matchamiyako.com/products/gabaron-100gr-matcha-teapor#40514941911133": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Gabaron",
@@ -589,7 +589,7 @@
       "watched": false
     },
     "https://matchamiyako.com/products/gabaron-40gr-matcha-teapor#40514985951325": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Gabaron",
@@ -2627,5 +2627,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-05T11:08:37+00:00"
+  "updated_at": "2026-12-05T18:08:35+00:00"
 }
