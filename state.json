@@ -237,17 +237,30 @@
       "variant": "100g Bag",
       "watched": false
     },
-    "https://japanesetea.sg/prd/choan-matcha-by-marukyu-koyamaen/": {
+    "https://japanesetea.sg/prd/choan-matcha-by-marukyu-koyamaen/#366-221": {
       "available": true,
       "brand": "Marukyu Koyamaen",
-      "currency": "SGD",
+      "currency": "USD",
       "item": "Choan",
-      "name": "https://japanesetea.sg/prd/choan-matcha-by-marukyu-koyamaen/",
+      "name": "Choan Matcha Powder by Marukyu Koyamaen",
       "official": false,
-      "price": null,
+      "price": 99.41,
       "site": "TeaLife (SG)",
       "url": "https://japanesetea.sg/prd/choan-matcha-by-marukyu-koyamaen/",
-      "variant": "",
+      "variant": "20g Can",
+      "watched": false
+    },
+    "https://japanesetea.sg/prd/choan-matcha-by-marukyu-koyamaen/#366-222": {
+      "available": false,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Choan",
+      "name": "Choan Matcha Powder by Marukyu Koyamaen",
+      "official": false,
+      "price": 193.26,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/choan-matcha-by-marukyu-koyamaen/",
+      "variant": "40g Can",
       "watched": false
     },
     "https://japanesetea.sg/prd/eiju-matcha-by-marukyu-koyamaen/#370-229": {
@@ -2614,5 +2627,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-06T03:08:33+00:00"
+  "updated_at": "2026-12-06T04:08:34+00:00"
 }
