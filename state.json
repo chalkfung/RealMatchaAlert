@@ -524,7 +524,7 @@
       "watched": true
     },
     "https://matchamiyako.com/products/aoarashi-40g#40019312377949": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Aoarashi",
@@ -576,7 +576,7 @@
       "watched": false
     },
     "https://matchamiyako.com/products/isuzu-100-gr-matcha#43278962589789": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Isuzu",
@@ -1993,7 +1993,7 @@
       "watched": false
     }
   },
-  "last_daily_summary": "2026-12-07",
+  "last_daily_summary": "2026-12-08",
   "list_prices": {
     "Marukyu Koyamaen": [
       {
@@ -2588,5 +2588,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-07T20:08:34+00:00"
+  "updated_at": "2026-12-07T23:08:33+00:00"
 }
