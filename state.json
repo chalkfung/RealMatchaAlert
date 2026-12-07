@@ -367,19 +367,6 @@
       "variant": "40g Can",
       "watched": false
     },
-    "https://japanesetea.sg/prd/ogurayama-30g-by-yamamasa-koyamaen/": {
-      "available": true,
-      "brand": "Yamamasa Koyamaen",
-      "currency": "USD",
-      "item": "Ogurayama",
-      "name": "Ogurayama 30g by Yamamasa Koyamaen",
-      "official": false,
-      "price": 41.54,
-      "site": "TeaLife (SG)",
-      "url": "https://japanesetea.sg/prd/ogurayama-30g-by-yamamasa-koyamaen/",
-      "variant": "",
-      "watched": false
-    },
     "https://japanesetea.sg/prd/tenjyu-award-winning-matcha-by-marukyu-koyamaen/#358-202": {
       "available": true,
       "brand": "Marukyu Koyamaen",
@@ -556,7 +543,7 @@
       "item": "Gabaron",
       "name": "Gabaron 100g matcha powder",
       "official": false,
-      "price": 79.0,
+      "price": 80.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/gabaron-100gr-matcha-teapor",
       "variant": "",
