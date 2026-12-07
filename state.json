@@ -725,7 +725,7 @@
       "item": "Shinobu no Shiro",
       "name": "Shinobu no Shiro 40g matcha powder",
       "official": false,
-      "price": 35.0,
+      "price": 36.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/shinobu-no-shiro-40g-matcha",
       "variant": "",
@@ -797,7 +797,7 @@
       "watched": false
     },
     "https://matchamiyako.com/products/wako-100g#40019312935005": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Wako",
@@ -2588,5 +2588,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-07T04:08:35+00:00"
+  "updated_at": "2026-12-07T18:08:39+00:00"
 }
