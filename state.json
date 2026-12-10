@@ -511,7 +511,7 @@
       "watched": false
     },
     "https://matchamiyako.com/products/aoarashi-100-g-matcha-bag#42551452827741": {
-      "available": false,
+      "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Aoarashi",
@@ -537,7 +537,7 @@
       "watched": false
     },
     "https://matchamiyako.com/products/gabaron-100gr-matcha-teapor#40514941911133": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Gabaron",
@@ -699,7 +699,7 @@
       "item": "Hatsu Enishi",
       "name": "Hatsu Enishi 40g Seasonal Premium Matcha (Limited Product)",
       "official": false,
-      "price": 65.0,
+      "price": 64.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/shincha-hatsu-enishi-40-gr-matcha-teapor",
       "variant": "",
@@ -2588,5 +2588,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-10T06:08:39+00:00"
+  "updated_at": "2026-12-10T08:08:33+00:00"
 }
