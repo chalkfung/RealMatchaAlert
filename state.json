@@ -823,7 +823,7 @@
       "watched": true
     },
     "https://matchamiyako.com/products/yugen#39982243446877": {
-      "available": false,
+      "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Yugen",
@@ -2588,5 +2588,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-11T11:08:33+00:00"
+  "updated_at": "2026-12-11T12:08:33+00:00"
 }
