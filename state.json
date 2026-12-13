@@ -823,7 +823,7 @@
       "watched": false
     },
     "https://matchamiyako.com/products/wakatake-200g-matcha-powder#40451984523357": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Wakatake",
@@ -888,7 +888,7 @@
       "watched": true
     },
     "https://matchamiyako.com/products/yugen#39982243446877": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Yugen",
@@ -2653,5 +2653,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-13T13:08:41+00:00"
+  "updated_at": "2026-12-13T15:08:40+00:00"
 }
