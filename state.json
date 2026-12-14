@@ -693,7 +693,7 @@
       "watched": true
     },
     "https://matchamiyako.com/products/kokonoe-mukashi-40g-matcha#43810194194525": {
-      "available": false,
+      "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Kokonoe no Mukashi",
@@ -2653,5 +2653,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-13T16:08:41+00:00"
+  "updated_at": "2026-12-14T03:08:42+00:00"
 }
