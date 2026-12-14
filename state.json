@@ -173,7 +173,7 @@
   },
   "items": {
     "https://japanesetea.sg/prd/aoarashi-matcha-by-marukyu-koyamaen/#357-199": {
-      "available": true,
+      "available": false,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
       "item": "Aoarashi",
@@ -2653,5 +2653,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-14T03:08:42+00:00"
+  "updated_at": "2026-12-14T09:08:41+00:00"
 }
