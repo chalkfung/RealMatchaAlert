@@ -263,7 +263,7 @@
       "variant": "40g Can",
       "watched": false
     },
-    "https://japanesetea.sg/prd/eiju-matcha-by-marukyu-koyamaen/": {
+    "https://japanesetea.sg/prd/eiju-matcha-by-marukyu-koyamaen/#370-229": {
       "available": true,
       "brand": "Marukyu Koyamaen",
       "currency": "USD",
@@ -273,7 +273,20 @@
       "price": 55.28,
       "site": "TeaLife (SG)",
       "url": "https://japanesetea.sg/prd/eiju-matcha-by-marukyu-koyamaen/",
-      "variant": "",
+      "variant": "20g Can",
+      "watched": false
+    },
+    "https://japanesetea.sg/prd/eiju-matcha-by-marukyu-koyamaen/#370-297": {
+      "available": false,
+      "brand": "Marukyu Koyamaen",
+      "currency": "USD",
+      "item": "Eiju",
+      "name": "Eiju Matcha Powder by Marukyu Koyamaen",
+      "official": false,
+      "price": 104.55,
+      "site": "TeaLife (SG)",
+      "url": "https://japanesetea.sg/prd/eiju-matcha-by-marukyu-koyamaen/",
+      "variant": "40g Can",
       "watched": false
     },
     "https://japanesetea.sg/prd/hatsu-no-mori-matcha-by-marukyu-koyamaen/#368-225": {
@@ -790,7 +803,7 @@
       "item": "Tsubokiri",
       "name": "Tsubokiri 40g matcha powder (Limited product)",
       "official": false,
-      "price": 61.0,
+      "price": 62.0,
       "site": "Matcha Miyako (Kyoto)",
       "url": "https://matchamiyako.com/products/tsubokiri-40-gr-matcha-teapor",
       "variant": "",
@@ -2045,7 +2058,7 @@
       "watched": false
     }
   },
-  "last_daily_summary": "2026-12-15",
+  "last_daily_summary": "2026-12-16",
   "list_prices": {
     "Marukyu Koyamaen": [
       {
@@ -2640,5 +2653,5 @@
     }
   },
   "tg_offset": 741155498,
-  "updated_at": "2026-12-15T22:08:39+00:00"
+  "updated_at": "2026-12-15T23:08:36+00:00"
 }
